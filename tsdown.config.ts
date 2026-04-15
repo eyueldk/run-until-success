@@ -1,0 +1,9 @@
+import { defineConfig } from "tsdown";
+
+export default defineConfig({
+  entry: ["src/cli.ts"],
+  platform: "node",
+  format: "esm",
+  outDir: "dist",
+  clean: true,
+});

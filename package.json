@@ -1,0 +1,45 @@
+{
+  "name": "@scriptmachine/run-until-success",
+  "version": "0.1.0",
+  "description": "Run a command repeatedly until it exits successfully",
+  "type": "module",
+  "license": "MIT",
+  "author": "eyueldk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eyueldk/run-until-success.git"
+  },
+  "bugs": {
+    "url": "https://github.com/eyueldk/run-until-success/issues"
+  },
+  "homepage": "https://github.com/eyueldk/run-until-success#readme",
+  "keywords": [
+    "cli",
+    "retry",
+    "spawn",
+    "command",
+    "until-success",
+    "exit-code"
+  ],
+  "files": ["dist", "README.md", "LICENSE"],
+  "bin": {
+    "run-until-success": "./dist/cli.mjs"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "prepack": "npm run build",
+    "start": "node dist/cli.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "cmd-ts": "^0.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsdown": "^0.21.8",
+    "typescript": "^6.0.2"
+  }
+}
