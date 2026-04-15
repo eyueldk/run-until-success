@@ -27,9 +27,9 @@
   },
   "scripts": {
     "build": "tsdown",
-    "prepack": "npm run build",
-    "start": "node dist/cli.mjs",
-    "typecheck": "tsc --noEmit"
+    "start": "bun dist/cli.mjs",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "bun run build"
   },
   "engines": {
     "node": ">=20.19.0"
