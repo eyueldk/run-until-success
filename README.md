@@ -1,13 +1,15 @@
-# `@scriptmachine/run-until-success`
+# `@eyueldk/run-until-success`
 
 CLI that runs a command repeatedly until it exits with status **0** (or until a limit or interrupt).
+
+Published as a **public** npm package under the `@eyueldk` scope.
 
 **Repository:** [github.com/eyueldk/run-until-success](https://github.com/eyueldk/run-until-success)
 
 ## Install
 
 ```bash
-npm install @scriptmachine/run-until-success
+npm install @eyueldk/run-until-success
 ```
 
 Requires **Node.js ≥ 20.19**.
@@ -41,13 +43,15 @@ npm run typecheck
 node dist/cli.mjs --help
 ```
 
-`npm pack` / `npm publish` runs `prepack`, which builds `dist/` first.
+`npm publish` runs `prepublishOnly`, which builds `dist/` first.
 
 ## Publishing
 
-1. Ensure you are logged in to npm and have publish rights to the `@scriptmachine` scope.
+This package is **public** (`publishConfig.access` is `public` in `package.json`).
+
+1. Log in to npm and ensure you have publish rights to the `@eyueldk` scope.
 2. Bump `version` in `package.json` as needed.
-3. Run `npm publish --access public` (scoped packages default to private unless you pass `--access public` the first time).
+3. Run `npm publish` (no extra `--access` flag required).
 
 ## License
 

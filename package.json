@@ -1,5 +1,5 @@
 {
-  "name": "@scriptmachine/run-until-success",
+  "name": "@eyueldk/run-until-success",
   "version": "0.1.0",
   "description": "Run a command repeatedly until it exits successfully",
   "type": "module",
@@ -13,6 +13,9 @@
     "url": "https://github.com/eyueldk/run-until-success/issues"
   },
   "homepage": "https://github.com/eyueldk/run-until-success#readme",
+  "publishConfig": {
+    "access": "public"
+  },
   "keywords": [
     "cli",
     "retry",
